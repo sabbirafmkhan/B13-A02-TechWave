@@ -1,0 +1,90 @@
+/* universal style */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  background-color: #1a0b2e;
+  color: white;
+}
+
+/* Common style */
+
+/* Navbar style */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 200px;
+}
+nav > ul {
+  display: flex;
+  gap: 2rem;
+  list-style-type: none;
+}
+nav > ul > li > a {
+  color: white;
+  font-size: 1rem;
+  text-decoration: none;
+}
+nav > h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+nav > h1 > span {
+  background: linear-gradient(to top right, #f7e93f, #fb09b4, #9100f8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+nav > button {
+  padding: 12px 16px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(to top right, #f7e93f, #fb09b4, #9100f8);
+  border-radius: 10px;
+  border: none;
+}
+nav > button:hover {
+  background: linear-gradient(#f7e93f, #fb09b4, #9100f8);
+  cursor: pointer;
+}
+
+/* hero section */
+.hero-section{
+  background-image: url(../assets/hero-bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 500px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+}
+.hero-section .round-mic-parent{
+  position: relative;
+}
+.hero-section .round-mic-parent .hero-circle{
+  width: 350px;
+  height: auto;
+}
+hero-mic{
+  height: 175px;
+  width: 116px;
+}
+
+/* Small device responsive 576px */
+
+@media screen and (max-width: 576px) {
+}
+
+@media screen and (min-width: 992px) {
+}
